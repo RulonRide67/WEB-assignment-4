@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border: 1px solid #ddd;
+}
+
+.card:hover {
+  background-color: #f8f9fa;
+}
+
+footer {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+  .card-title {
+    font-size: 16px;
+  }
+  footer {
+    font-size: 12px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+  body {
+    font-size: 16px;
+  }
+  .card-title {
+    font-size: 18px;
+  }
+  .p-3 {
+    padding: 1.5rem !important;
+  }
+}
+
+/* Desktop */
+@media (min-width: 993px) {
+  body {
+    font-size: 18px;
+  }
+  .card-title {
+    font-size: 20px;
+  }
+}
